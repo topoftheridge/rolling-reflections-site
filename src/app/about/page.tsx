@@ -3,33 +3,29 @@ import Image from "next/image";
 import Hero from "@/components/Hero";
 import Link from "next/link";
 
-// [[ABOUT_PAGE]]
-
 export const metadata: Metadata = {
-  title: "About Us | [[BUSINESS_NAME]]",
-  description: "[[BUSINESS_NAME]] provides professional auto detailing in [[CITY]], [[STATE]]. Learn about our team, services, and commitment to quality.",
+  title: "About Us | Rolling Reflections Mobile Detailing",
+  description: "Rolling Reflections Mobile Detailing provides professional mobile auto detailing across Philadelphia, PA and South Jersey. Learn about our team and services.",
 };
 
 export default function AboutPage() {
   return (
     <>
       <div className="relative overflow-hidden">
-        {/* [[ABOUT_HEADER_IMAGE]] — Replace /aboutcard1.jpg with client's about header photo */}
         <Image src="/aboutcard1.jpg" alt="" fill className="object-cover object-center" priority />
-        <div className="absolute inset-0 bg-black/60" />
+        <div className="absolute inset-0 bg-black/65" />
         <div className="relative">
           <Hero
-            title="[[BUSINESS_NAME]]"
-            subtitle="[[ABOUT_HERO_SUBTITLE]]"
-            {/* e.g. "Professional Auto Detailing in [City], [State]" */}
+            title="Rolling Reflections Mobile Detailing"
+            subtitle="Professional Mobile Detailing — Philadelphia & South Jersey"
             showCTA={false}
           />
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row gap-4 justify-center pb-12 -mt-20">
-            <Link href="/get-quote" className="inline-flex items-center justify-center bg-primary text-white font-bold px-8 py-4 rounded-lg hover:bg-primary-dark transition text-lg">
+            <Link href="/get-quote" className="inline-flex items-center justify-center bg-primary text-black font-bold px-8 py-4 rounded-lg hover:bg-primary-dark transition text-lg">
               GET A FREE QUOTE
             </Link>
-            <a href="tel:[[PHONE_LINK]]" className="inline-flex items-center justify-center bg-white/10 backdrop-blur text-white font-bold px-8 py-4 rounded-lg hover:bg-white/20 transition border border-white/20 text-lg">
-              Call [[PHONE_DISPLAY]]
+            <a href="tel:+12675951128" className="inline-flex items-center justify-center bg-white/10 backdrop-blur text-white font-bold px-8 py-4 rounded-lg hover:bg-white/20 transition border border-white/20 text-lg">
+              Call (267) 595-1128
             </a>
           </div>
         </div>
@@ -41,36 +37,42 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             <div>
               <h2 className="text-2xl lg:text-3xl font-bold text-white mb-4">
-                [[ABOUT_H2]] | <span className="text-primary">[[BUSINESS_NAME]]</span>
-                {/* e.g. "Auto Detailing in Delaware County, PA" */}
+                Mobile Detailing in Philadelphia &amp; South Jersey | <span className="text-primary">Rolling Reflections</span>
               </h2>
               <p className="text-primary font-medium mb-8 text-lg">
-                [[ABOUT_INTRO_BOLD]]
-                {/* 1–2 sentence bold intro about what the business does */}
+                Rolling Reflections Mobile Detailing brings professional, showroom-quality auto detailing directly to your doorstep — serving Philadelphia, PA and all of South Jersey.
               </p>
               <div className="prose prose-invert max-w-none text-gray-300 leading-relaxed space-y-4">
-                <p>[[ABOUT_PARA_1]]</p>
-                <p>[[ABOUT_PARA_2]]</p>
+                <p>
+                  We believe getting your car detailed should be as easy as making a phone call. That&apos;s why we built Rolling Reflections as a fully mobile operation — no shop, no drop-off, no waiting. Our team comes to you fully equipped with everything needed to transform your vehicle inside and out.
+                </p>
+                <p>
+                  From the streets of Philadelphia to the suburbs of South Jersey, we&apos;ve been serving drivers across the Delaware Valley with interior and exterior detailing services. Whether your car needs a deep interior steam clean after a long winter, or an exterior correction and wax to bring the paint back to life — we do it all on-location.
+                </p>
               </div>
             </div>
 
-            {/* [[ABOUT_IMAGE_1]] — Replace src with first about image */}
             <div className="rounded-xl overflow-hidden border border-white/10 bg-dark-lighter aspect-[4/3] flex items-center justify-center">
-              {/* <Image src="/about-1.jpg" alt="[[BUSINESS_NAME]] detailing work" width={600} height={450} className="object-cover w-full h-full" /> */}
-              <span className="text-gray-600 text-sm">[Image Placeholder — about-1.jpg]</span>
+              {/* Replace with real about image once uploaded */}
+              <span className="text-gray-600 text-sm">[Image — about-1.jpg]</span>
             </div>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start mt-16">
-            {/* [[ABOUT_IMAGE_2]] */}
             <div className="rounded-xl overflow-hidden border border-white/10 bg-dark-lighter aspect-[4/3] flex items-center justify-center order-2 lg:order-1">
-              {/* <Image src="/about-2.jpg" alt="[[BUSINESS_NAME]] team at work" width={600} height={450} className="object-cover w-full h-full" /> */}
-              <span className="text-gray-600 text-sm">[Image Placeholder — about-2.jpg]</span>
+              <span className="text-gray-600 text-sm">[Image — about-2.jpg]</span>
             </div>
             <div className="order-1 lg:order-2">
               <div className="prose prose-invert max-w-none text-gray-300 leading-relaxed space-y-4">
-                <p>[[ABOUT_PARA_3]]</p>
-                <p>[[ABOUT_PARA_4]]</p>
+                <p>
+                  Our interior detailing service includes steam cleaning, carpet shampooing, stain and odor removal, leather conditioning, and full dashboard and console detailing. We remove everything from pet hair and food stains to smoke odors — leaving your interior sanitized, fresh, and like new.
+                </p>
+                <p>
+                  On the exterior, we perform hand washes, clay bar paint decontamination, machine and hand wax, bug and tar removal, tire dressing, and chrome polishing. We treat every vehicle with care and precision — from daily drivers to show cars.
+                </p>
+                <p>
+                  Two numbers, one team. Call (267) 595-1128 or (973) 388-1458 and we&apos;ll get you scheduled.
+                </p>
               </div>
             </div>
           </div>
@@ -84,13 +86,11 @@ export default function AboutPage() {
             Our <span className="text-primary">Work</span>
           </h2>
           <p className="text-gray-400 text-center mb-12 max-w-2xl mx-auto">
-            A look at some of the vehicles we&apos;ve brought back to life.
+            A look at some of the vehicles we&apos;ve transformed across Philadelphia and South Jersey.
           </p>
-          {/* [[GALLERY]] — Replace placeholders with real gallery images (gallery-1.jpg through gallery-8.jpg in /public) */}
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
             {[1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
               <div key={i} className="rounded-lg overflow-hidden border border-white/10 bg-dark-lighter aspect-square flex items-center justify-center">
-                {/* <Image src={`/gallery-${i}.jpg`} alt={`Detailing work ${i}`} width={400} height={400} className="object-cover w-full h-full" /> */}
                 <span className="text-gray-600 text-xs">[gallery-{i}.jpg]</span>
               </div>
             ))}
@@ -104,10 +104,10 @@ export default function AboutPage() {
           <h2 className="text-3xl font-bold text-white mb-4">
             Ready to See the <span className="text-primary">Difference</span>?
           </h2>
-          <p className="text-gray-400 mb-6">Get in touch today for a free quote.</p>
+          <p className="text-gray-400 mb-6">Get in touch for a free quote. We serve Philadelphia, South Jersey, and surrounding areas.</p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="tel:[[PHONE_LINK]]" className="inline-flex items-center justify-center bg-primary text-white font-bold px-8 py-4 rounded-lg hover:bg-primary-dark transition text-lg">
-              Call [[PHONE_DISPLAY]]
+            <a href="tel:+12675951128" className="inline-flex items-center justify-center bg-primary text-black font-bold px-8 py-4 rounded-lg hover:bg-primary-dark transition text-lg">
+              Call (267) 595-1128
             </a>
             <Link href="/get-quote" className="inline-flex items-center justify-center bg-white/10 text-white font-bold px-8 py-4 rounded-lg hover:bg-white/20 transition border border-white/20 text-lg">
               GET A FREE QUOTE

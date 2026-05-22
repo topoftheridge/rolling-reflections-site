@@ -6,20 +6,22 @@ import Footer from "@/components/Footer";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
-// [[SEO_META]] — Fill in the business name, city, state, and primary services.
 export const metadata: Metadata = {
   title: {
-    default: "[[BUSINESS_NAME]] | Professional Auto Detailing in [[CITY]], [[STATE]]",
-    template: "%s | [[BUSINESS_NAME]]",
+    default: "Rolling Reflections Mobile Detailing | Philadelphia & South Jersey",
+    template: "%s | Rolling Reflections Mobile Detailing",
   },
   description:
-    "Professional auto detailing in [[CITY]], [[STATE]]. Interior & exterior detailing, paint correction, waxing, and more. Call [[PHONE_DISPLAY]].",
+    "Professional mobile detailing in Philadelphia, PA and South Jersey. Interior & exterior detailing — we come to you. Call (267) 595-1128 or (973) 388-1458.",
   keywords: [
-    "auto detailing [[CITY]] [[STATE]]",
-    "car detailing [[CITY]]",
-    "interior detailing [[CITY]]",
-    "exterior detailing [[CITY]]",
-    "[[BUSINESS_NAME]]",
+    "mobile detailing Philadelphia",
+    "mobile detailing South Jersey",
+    "car detailing Philadelphia PA",
+    "auto detailing South Jersey",
+    "Rolling Reflections Mobile Detailing",
+    "interior detailing Philadelphia",
+    "exterior detailing South Jersey",
+    "mobile car wash Philadelphia",
   ],
   icons: {
     icon: [

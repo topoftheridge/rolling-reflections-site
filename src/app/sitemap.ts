@@ -1,8 +1,7 @@
 import { MetadataRoute } from "next";
 import { locations } from "@/data/locations";
 
-// [[SITEMAP]] — Replace [[DOMAIN]] with the client's domain e.g. "https://example.com"
-const BASE_URL = "https://[[DOMAIN]]";
+const BASE_URL = "https://rollingreflectionsdetailing.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = [
