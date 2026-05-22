@@ -19,12 +19,12 @@
 }
 
 @theme {
-  --color-primary: #c8a04a;
-  --color-primary-light: #d9b96a;
-  --color-primary-dark: #a8832e;
-  --color-accent: #c8a04a;
-  --color-accent-light: #d9b96a;
-  --color-accent-dark: #a8832e;
+  --color-primary: #2E80A6;
+  --color-primary-light: #4A9BBF;
+  --color-primary-dark: #1d6285;
+  --color-accent: #2E80A6;
+  --color-accent-light: #4A9BBF;
+  --color-accent-dark: #1d6285;
   --color-dark: #0a0a0a;
   --color-dark-light: #111111;
   --color-dark-lighter: #1a1a1a;

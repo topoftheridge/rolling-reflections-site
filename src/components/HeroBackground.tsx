@@ -5,7 +5,7 @@ export default function HeroBackground({ children }: { children: React.ReactNode
   return (
     <div className="relative overflow-hidden">
       <Image
-        src="/hero-bg.jpg"
+        src="/rollingreflectionsdetailinghero.png"
         alt=""
         fill
         className="object-cover object-center"
